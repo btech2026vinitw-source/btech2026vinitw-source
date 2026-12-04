@@ -1,8 +1,9 @@
 # 💫 About Me:
 I am currently working on github<br>
-B.Tech CSE Student | Aspiring Software Developer 💻
-Learning, building, and exploring the world of technology.
-Turning ideas into code, one project at a time. 🚀
+B.Tech CSE Student <br> 
+Aspiring Software Developer 💻 <br>
+Learning, building, and exploring the world of technology.<br>
+Turning ideas into code, one project at a time. 🚀<br>
 
 
 ## 🌐 Socials:
